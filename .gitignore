@@ -1,1 +1,6 @@
 CLAUDE.md
+.DS_Store
+scripts/.DS_Store
+scripts/ps/.DS_Store
+scripts/ps/tests/.DS_Store
+scripts/ps/tests/fixtures/.DS_Store
